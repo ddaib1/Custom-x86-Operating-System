@@ -1,0 +1,12 @@
+global _start
+[extern main]
+[bits 32]
+
+_start:
+	call main
+	jmp halt
+
+halt:
+	cli
+	hlt	
+	jmp halt
